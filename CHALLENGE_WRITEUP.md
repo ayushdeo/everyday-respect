@@ -37,7 +37,5 @@ A primary consideration was **Network Security & Same-Origin Access**. By routin
 ---
 
 ### Links & Credentials
-- **Public URL**: [http://172.169.250.108](http://172.169.250.108)
-- **Admin Username**: `admin`
-- **Admin Password**: `cvatayush26`
+- **Demo access**: credentials are shared on request.
 - **GitHub Repository**: [https://github.com/ayushdeo/everyday-respect/tree/develop](https://github.com/ayushdeo/everyday-respect/tree/develop)
