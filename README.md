@@ -7,9 +7,7 @@ This repository contains a modified fork of CVAT (Computer Vision Annotation Too
 
 ## Public Deployment
 - IMPORTANT: I have stopped the VM, please email me to test performance eval.
-- **URL**: [http://172.169.250.108](http://172.169.250.108)
-- **Username**: `admin`
-- **Password**: `cvatayush26`
+- **Access**: demo credentials are shared on request.
 
 ---
 
